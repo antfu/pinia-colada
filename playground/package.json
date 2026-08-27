@@ -33,7 +33,7 @@
     "@nostics/unplugin": "^1.1.0",
     "@pinia/colada-devtools": "workspace:^",
     "@tailwindcss/vite": "^4.3.3",
-    "@types/node": "^26.2.0",
+    "@types/node": "^26.4.0",
     "@vitejs/plugin-vue": "^6.0.8",
     "@vue/tsconfig": "^0.9.1",
     "autoprefixer": "^10.5.4",
